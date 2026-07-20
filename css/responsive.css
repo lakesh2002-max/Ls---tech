@@ -1,0 +1,79 @@
+/**
+ * LS Tech Website — Responsive Layout Styles (Mobile First)
+ * ========================================================
+ */
+
+/* Tablet (max-width: 1024px) */
+@media (max-width: 1024px) {
+  .nav__list { display: none; }
+  .hamburger { display: flex; }
+  .mobile-menu { display: none; }
+
+  .hero__container    { grid-template-columns: 1fr; text-align: center; }
+  .hero__badges       { justify-content: center; }
+  .hero__cta          { justify-content: center; }
+  .hero__supporting   { text-align: left; }
+  .hero__visual       { display: none; }
+
+  .about__grid        { grid-template-columns: 1fr; }
+  .about__visual      { order: -1; }
+  .about__stats       { flex-wrap: wrap; justify-content: center; }
+
+  .services__grid     { grid-template-columns: repeat(2, 1fr); }
+  .videos__grid       { grid-template-columns: repeat(2, 1fr); }
+  .projects__grid     { grid-template-columns: repeat(2, 1fr); }
+
+  .contact__grid      { grid-template-columns: 1fr; }
+  .footer__grid       { grid-template-columns: 1fr 1fr; }
+
+  .btn--youtube.btn--sm.nav-only { display: none; }
+  .blog__grid { grid-template-columns: repeat(2, 1fr); }
+  .admin-form__row { grid-template-columns: 1fr; }
+}
+
+/* Mobile (max-width: 640px) */
+@media (max-width: 640px) {
+  :root { --sp-20: 3rem; }
+
+  .nav__actions { gap: var(--sp-2); }
+  .btn--youtube.btn--sm { display: none; }
+
+  .hero__heading   { font-size: var(--text-3xl); }
+  .hero__cta       { flex-direction: column; width: 100%; }
+  .hero__cta .btn  { width: 100%; }
+
+  .services__grid  { grid-template-columns: 1fr; }
+  .videos__grid    { grid-template-columns: 1fr; }
+  .projects__grid  { grid-template-columns: 1fr; }
+  .skills__grid    { grid-template-columns: 1fr; }
+  .future__grid    { grid-template-columns: 1fr; }
+
+  .footer__grid    { grid-template-columns: 1fr; gap: var(--sp-8); }
+
+  .about__stats    { gap: var(--sp-3); }
+  .about__stat     { padding: var(--sp-2) var(--sp-3); }
+
+  .timeline::before { left: 28px; }
+  .timeline__item   { grid-template-columns: 56px 1fr; gap: var(--sp-3); }
+  .timeline__icon   { width: 56px; height: 56px; font-size: var(--text-lg); }
+
+  .contact__form-wrap { padding: var(--sp-5); }
+
+  .whatsapp-float { bottom: var(--sp-4); right: var(--sp-4); }
+  .back-to-top    { bottom: var(--sp-4); left: var(--sp-4); }
+
+  .skills__legend { flex-direction: column; align-items: flex-start; }
+  
+  .blog__grid { grid-template-columns: 1fr; }
+  .modal-box { border-radius: var(--radius-lg); }
+  .blog-modal__content { padding: var(--sp-4); }
+  .admin-panel { max-height: 100vh; border-radius: 0; }
+  .admin-form__actions { flex-direction: column; }
+}
+
+/* Very small (max-width: 360px) */
+@media (max-width: 360px) {
+  .lang-switcher__text { display: none; }
+  .logo__tech { font-size: var(--text-xl); }
+  .logo__ls   { font-size: var(--text-xl); }
+}

@@ -1,0 +1,1149 @@
+<!DOCTYPE html>
+<html lang="hi" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO — dynamically updated by i18n.js -->
+  <title>LS Tech | हिंदी YouTuber, AI Learning और छोटे Digital Projects</title>
+  <meta name="description" content="LS Tech एक हिंदी YouTube creator की personal website है, जहाँ बच्चों के learning videos, AI prompts, छोटे apps, websites और digital experiments साझा किए जाते हैं।" />
+  <meta name="keywords" content="LS Tech, Hindi YouTuber, AI Learning Hindi, Kids Learning Videos, Hindi Educational Videos, AI Prompts Hindi, Small App Projects, Flutter Learning, Website Learning, Hindi Tech Creator" />
+  <meta name="author" content="LS Tech" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="LS Tech | हिंदी YouTuber & AI Learner" />
+  <meta property="og:description" content="बच्चों के learning videos, AI prompts, छोटे apps और digital experiments।" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/og-image.png" />
+  <meta property="og:url" content="https://lstech.vercel.app" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="LS Tech | Hindi YouTuber & AI Learner" />
+  <meta name="twitter:description" content="Kids learning videos, AI prompts, small apps and digital experiments." />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="assets/favicon.svg" />
+
+  <!-- Google Fonts: Hind (Hindi) + Inter (English) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="./css/variables.css" />
+  <link rel="stylesheet" href="./css/light.css" />
+  <link rel="stylesheet" href="./css/dark.css" />
+  <link rel="stylesheet" href="./css/animations.css" />
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="stylesheet" href="./css/responsive.css" />
+
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://lstech.vercel.app" />
+
+  <!-- PWA Manifest -->
+  <link rel="manifest" href="manifest.json" />
+
+  <!-- Structured Data / Schema.org JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://lstech.vercel.app/#website",
+        "url": "https://lstech.vercel.app/",
+        "name": "LS Tech",
+        "description": "LS Tech Hindi YouTuber & AI Learning Personal Website",
+        "publisher": {
+          "@id": "https://lstech.vercel.app/#organization"
+        },
+        "inLanguage": ["hi", "en"]
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://lstech.vercel.app/#organization",
+        "name": "LS Tech",
+        "url": "https://lstech.vercel.app/",
+        "logo": "https://lstech.vercel.app/assets/favicon.svg",
+        "sameAs": [
+          "https://www.youtube.com/@nursarykids2002"
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://lstech.vercel.app/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://lstech.vercel.app/"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Reading Progress Bar (V2.0 Addition) -->
+  <div class="reading-progress" id="readingProgress" style="position:fixed; top:0; left:0; height:4px; width:0%; background:var(--color-blue-light); z-index:9999; transition:width 0.1s ease;"></div>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       HEADER / NAVBAR
+  ═══════════════════════════════════════════════════════════ -->
+  <header class="header" id="header">
+    <nav class="nav container">
+
+      <!-- Logo -->
+      <a href="#home" class="nav__logo" aria-label="LS Tech Home">
+        <span class="logo__ls">LS</span><span class="logo__tech">Tech</span>
+        <span class="logo__icon" aria-hidden="true">✦</span>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <ul class="nav__list" id="navList">
+        <li><a href="#home"     class="nav__link" data-i18n="nav.home">होम</a></li>
+        <li><a href="#about"    class="nav__link" data-i18n="nav.about">मेरे बारे में</a></li>
+        <li><a href="#services" class="nav__link" data-i18n="nav.services">मैं क्या करता हूं</a></li>
+        <li><a href="#videos"   class="nav__link" data-i18n="nav.videos">Videos</a></li>
+        <li><a href="#projects" class="nav__link" data-i18n="nav.projects">Projects</a></li>
+        <li><a href="#prompts"  class="nav__link" data-i18n="prompts.heading">AI Prompt Library</a></li>
+        <li><a href="#downloads" class="nav__link" data-i18n="downloads.heading">Downloads</a></li>
+        <li><a href="#blog"     class="nav__link" data-i18n="blog.heading">Blog</a></li>
+        <li><a href="#contact"  class="nav__link" data-i18n="nav.contact">संपर्क करें</a></li>
+      </ul>
+
+      <!-- Right Actions -->
+      <div class="nav__actions">
+        <!-- Live Search -->
+        <button class="search-trigger" id="navSearchBtn" aria-label="Search" title="Search (Ctrl+K)" style="background:none;border:none;color:var(--color-white);font-size:18px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;padding:var(--sp-2);">
+          🔍
+        </button>
+
+        <!-- Settings -->
+        <button id="settingsTrigger" aria-label="Settings" title="Settings" style="background:none;border:none;color:var(--color-white);font-size:18px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;padding:var(--sp-2);">
+          ⚙️
+        </button>
+
+        <!-- Install App (PWA) -->
+        <button id="pwaInstallBtn" class="btn btn--outline btn--sm" style="display:none;" hidden>
+          📲 Install App
+        </button>
+
+        <!-- Language Switcher -->
+        <button class="lang-switcher" id="langSwitcher" aria-label="Switch Language" title="Change Language">
+          <span class="lang-switcher__flag" id="langFlag">🇺🇸</span>
+          <span class="lang-switcher__text" id="langText" data-i18n="nav.langSwitch">English</span>
+        </button>
+
+        <!-- YouTube CTA -->
+        <a href="#" id="navYoutubeBtn" class="btn btn--youtube btn--sm" target="_blank" rel="noopener noreferrer" data-i18n="nav.youtubeBtn">
+          ▶ YouTube Channel
+        </a>
+
+        <!-- Hamburger -->
+        <button class="hamburger" id="hamburger" aria-label="Toggle Menu" aria-expanded="false">
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+        </button>
+      </div>
+
+    </nav>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <ul class="mobile-menu__list">
+        <li><a href="#home"     class="mobile-menu__link" data-i18n="nav.home">होम</a></li>
+        <li><a href="#about"    class="mobile-menu__link" data-i18n="nav.about">मेरे बारे में</a></li>
+        <li><a href="#services" class="mobile-menu__link" data-i18n="nav.services">मैं क्या करता हूं</a></li>
+        <li><a href="#videos"   class="mobile-menu__link" data-i18n="nav.videos">Videos</a></li>
+        <li><a href="#projects" class="mobile-menu__link" data-i18n="nav.projects">Projects</a></li>
+        <li><a href="#prompts"  class="mobile-menu__link" data-i18n="prompts.heading">AI Prompt Library</a></li>
+        <li><a href="#downloads" class="mobile-menu__link" data-i18n="downloads.heading">Downloads</a></li>
+        <li><a href="#blog"     class="mobile-menu__link" data-i18n="blog.heading">Blog</a></li>
+        <li><a href="#contact"  class="mobile-menu__link" data-i18n="nav.contact">संपर्क करें</a></li>
+        <li>
+          <a href="#" id="mobileYoutubeBtn" class="btn btn--youtube btn--full" target="_blank" rel="noopener noreferrer" data-i18n="nav.youtubeBtn">▶ YouTube Channel</a>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         HERO SECTION
+    ═══════════════════════════════════════════════════════════ -->
+    <section class="hero" id="home">
+      <div class="container hero__container">
+
+        <!-- Text Content -->
+        <div class="hero__content reveal">
+          <div class="hero__badges">
+            <span class="badge badge--blue" data-i18n="hero.badge1">हिंदी YouTuber</span>
+            <span class="badge badge--light" data-i18n="hero.badge2">AI Learner</span>
+            <span class="badge badge--outline" data-i18n="hero.badge3">Content Creator</span>
+          </div>
+
+          <p class="hero__greeting" data-i18n="hero.greeting">नमस्ते,</p>
+          <h1 class="hero__heading" data-i18n="hero.heading">मैं LS Tech चलाता हूं</h1>
+          <p class="hero__subheading" data-i18n="hero.subheading">मैं एक साधारण हिंदी YouTuber हूं और AI की मदद से वीडियो, छोटे apps, websites और नए digital experiments करता हूं।</p>
+          <p class="hero__supporting" data-i18n="hero.supporting">मैं अभी सीख रहा हूं। जो चीजें सीखता हूं, उन्हें आसान भाषा में लोगों के साथ साझा करने की कोशिश करता हूं।</p>
+
+          <div class="hero__cta">
+            <a href="#videos"  class="btn btn--primary" data-i18n="hero.btnVideos">मेरे वीडियो देखें</a>
+            <a href="#projects" class="btn btn--outline" data-i18n="hero.btnProjects">मेरे Projects देखें</a>
+            <a href="#"        class="btn btn--whatsapp btn--sm" id="heroWhatsappBtn" data-i18n="hero.btnWhatsapp">💬 WhatsApp पर बात करें</a>
+          </div>
+        </div>
+
+        <!-- Hero Illustration -->
+        <div class="hero__visual reveal reveal--right">
+          <div class="hero__card-float">
+            <div class="hero__illustration">
+              <div class="hero__laptop">
+                <div class="hero__laptop-screen">
+                  <div class="hero__code-lines">
+                    <span class="code-line cl-1"></span>
+                    <span class="code-line cl-2"></span>
+                    <span class="code-line cl-3"></span>
+                    <span class="code-line cl-4"></span>
+                    <span class="code-line cl-5"></span>
+                  </div>
+                  <div class="hero__yt-icon">▶</div>
+                </div>
+                <div class="hero__laptop-base"></div>
+              </div>
+              <!-- Floating Icons -->
+              <div class="float-icon float-icon--1" aria-hidden="true">🤖</div>
+              <div class="float-icon float-icon--2" aria-hidden="true">▶</div>
+              <div class="float-icon float-icon--3" aria-hidden="true">📱</div>
+              <div class="float-icon float-icon--4" aria-hidden="true">✨</div>
+              <div class="float-icon float-icon--5" aria-hidden="true">💡</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Featured strip (V2.0 Addition) -->
+      <div class="container featured-strip reveal" style="margin-top: var(--sp-8); display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--sp-5);">
+        <!-- Live Search Card -->
+        <div class="search-trigger" style="background: var(--color-card); border: 1px solid var(--color-border); border-radius: var(--radius-lg); padding: var(--sp-5); cursor: pointer; display: flex; align-items: center; gap: var(--sp-3); transition: all var(--dur-normal) var(--ease);">
+          <div style="font-size: 28px;">🔍</div>
+          <div>
+            <h4 style="color: var(--color-white); font-weight: 700; margin-bottom: 2px;" data-i18n="search.placeholder">खोजें (Search)...</h4>
+            <p style="font-size: var(--text-xs); color: var(--color-gray-dim);" data-i18n="search.tip">पूरी वेबसाइट में खोजें</p>
+          </div>
+        </div>
+
+        <!-- Featured Project Preview -->
+        <div id="featuredProjectCard" style="background: var(--color-card); border: 1px solid var(--color-border); border-radius: var(--radius-lg); padding: var(--sp-5); display: flex; align-items: center; gap: var(--sp-3); position: relative; overflow: hidden;">
+          <div style="font-size: 28px;">⭐</div>
+          <div style="flex:1; overflow: hidden;">
+            <span style="font-size: 10px; font-weight:700; color:var(--color-blue-light); text-transform:uppercase; letter-spacing:0.05em;">Featured Project</span>
+            <h4 id="featuredProjectTitle" style="color: var(--color-white); font-weight: 700; margin-bottom: 2px; text-overflow:ellipsis; overflow:hidden; white-space:nowrap;">Trade Calculator</h4>
+            <a href="#projects" style="font-size: var(--text-xs); color: var(--color-blue-light); font-weight:600; text-decoration:none;">View Details →</a>
+          </div>
+        </div>
+
+        <!-- Featured Video Preview -->
+        <div id="featuredVideoCard" style="background: var(--color-card); border: 1px solid var(--color-border); border-radius: var(--radius-lg); padding: var(--sp-5); display: flex; align-items: center; gap: var(--sp-3); position: relative; overflow: hidden; cursor:pointer;">
+          <div style="font-size: 28px;">📺</div>
+          <div style="flex:1; overflow: hidden;">
+            <span style="font-size: 10px; font-weight:700; color:var(--color-blue-light); text-transform:uppercase; letter-spacing:0.05em;">Latest Video</span>
+            <h4 id="featuredVideoTitle" style="color: var(--color-white); font-weight: 700; margin-bottom: 2px; text-overflow:ellipsis; overflow:hidden; white-space:nowrap;">Learning Video</h4>
+            <span style="font-size: var(--text-xs); color: var(--color-blue-light); font-weight:600;">Play Now ▶</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll Indicator -->
+      <div class="hero__scroll">
+        <div class="scroll-dot"></div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         ABOUT SECTION
+    ═══════════════════════════════════════════════════════════ -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="about__grid">
+
+          <!-- Avatar / Visual -->
+          <div class="about__visual reveal">
+            <div class="about__avatar-wrap">
+              <div class="about__avatar" aria-hidden="true">
+                <span class="avatar__initials">LS</span>
+                <div class="avatar__ring"></div>
+              </div>
+              <div class="about__stats">
+                <div class="about__stat">
+                  <span class="stat__value" data-i18n="about.stat1Value">हिंदी</span>
+                  <span class="stat__label" data-i18n="about.stat1Label">भाषा</span>
+                </div>
+                <div class="about__stat">
+                  <span class="stat__value" data-i18n="about.stat2Value">AI</span>
+                  <span class="stat__label" data-i18n="about.stat2Label">से सीखना</span>
+                </div>
+                <div class="about__stat">
+                  <span class="stat__value" data-i18n="about.stat3Value">सच्ची</span>
+                  <span class="stat__label" data-i18n="about.stat3Label">Journey</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Text Content -->
+          <div class="about__content reveal reveal--right">
+            <h2 class="section__heading" data-i18n="about.heading">मेरे बारे में</h2>
+            <p data-i18n="about.p1">मैं कोई बड़ा professional developer या software company owner नहीं हूं। मैं एक साधारण हिंदी YouTuber हूं, जिसे नई technology और AI के बारे में सीखना पसंद है।</p>
+            <p data-i18n="about.p2">AI की मदद से मैं बच्चों के learning videos, YouTube content, thumbnails, prompts, छोटे apps और सामान्य websites बनाने की कोशिश करता हूं।</p>
+            <p data-i18n="about.p3">मैं हर दिन कुछ नया सीख रहा हूं। इस website पर मैं अपने बनाए हुए काम, experiments और सीखने की journey साझा करूंगा।</p>
+
+            <blockquote class="about__quote">
+              <span class="quote__label" data-i18n="about.quoteLabel">मेरी सोच:</span>
+              <p data-i18n="about.quote">सीखते रहो, कोशिश करते रहो और AI का सही इस्तेमाल करके कुछ उपयोगी बनाते रहो।</p>
+            </blockquote>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         SERVICES SECTION
+    ═══════════════════════════════════════════════════════════ -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section__header reveal">
+          <h2 class="section__heading" data-i18n="services.heading">मैं क्या करता हूं?</h2>
+          <p class="section__subheading" data-i18n="services.subheading">कुछ साधारण चीजें, जिन्हें मैं AI की मदद से सीख रहा हूं और बना रहा हूं।</p>
+        </div>
+
+        <div class="services__grid">
+
+          <article class="service-card reveal" tabindex="0">
+            <div class="service-card__icon" aria-hidden="true">📹</div>
+            <h3 class="service-card__title" data-i18n="services.card1Title">YouTube Videos</h3>
+            <p class="service-card__desc"  data-i18n="services.card1Desc">बच्चों और सामान्य दर्शकों के लिए हिंदी में videos बनाता हूं।</p>
+            <a href="#videos" class="service-card__link" data-i18n="services.card1Btn">Videos देखें →</a>
+          </article>
+
+          <article class="service-card reveal" tabindex="0">
+            <div class="service-card__icon" aria-hidden="true">👶</div>
+            <h3 class="service-card__title" data-i18n="services.card2Title">Kids Learning Content</h3>
+            <p class="service-card__desc"  data-i18n="services.card2Desc">बच्चों के लिए animals, vehicles, body parts, tables और shapes पर videos बनाता हूं।</p>
+            <a href="#videos" class="service-card__link" data-i18n="services.card2Btn">और जानें →</a>
+          </article>
+
+          <article class="service-card reveal" tabindex="0">
+            <div class="service-card__icon" aria-hidden="true">🤖</div>
+            <h3 class="service-card__title" data-i18n="services.card3Title">AI Video Prompts</h3>
+            <p class="service-card__desc"  data-i18n="services.card3Desc">AI video tools के लिए scene-wise prompts और छोटी stories तैयार करता हूं।</p>
+            <a href="#projects" class="service-card__link" data-i18n="services.card3Btn">और जानें →</a>
+          </article>
+
+          <article class="service-card reveal" tabindex="0">
+            <div class="service-card__icon" aria-hidden="true">🌐</div>
+            <h3 class="service-card__title" data-i18n="services.card4Title">छोटी Websites</h3>
+            <p class="service-card__desc"  data-i18n="services.card4Desc">AI की मदद से साधारण personal, business और information websites बनाने की कोशिश करता हूं।</p>
+            <a href="#projects" class="service-card__link" data-i18n="services.card4Btn">Projects देखें →</a>
+          </article>
+
+          <article class="service-card reveal" tabindex="0">
+            <div class="service-card__icon" aria-hidden="true">📱</div>
+            <h3 class="service-card__title" data-i18n="services.card5Title">छोटे Apps</h3>
+            <p class="service-card__desc"  data-i18n="services.card5Desc">Flutter और AI tools की सहायता से छोटे utility और learning apps पर काम करता हूं।</p>
+            <a href="#projects" class="service-card__link" data-i18n="services.card5Btn">Projects देखें →</a>
+          </article>
+
+          <article class="service-card reveal" tabindex="0">
+            <div class="service-card__icon" aria-hidden="true">✨</div>
+            <h3 class="service-card__title" data-i18n="services.card6Title">AI Learning</h3>
+            <p class="service-card__desc"  data-i18n="services.card6Desc">नई AI tools को सीखता हूं और उनसे क्या बनाया जा सकता है, इस पर experiment करता हूं।</p>
+            <a href="#journey"  class="service-card__link" data-i18n="services.card6Btn">और जानें →</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         YOUTUBE VIDEOS SECTION
+    ═══════════════════════════════════════════════════════════ -->
+    <section class="section videos" id="videos">
+      <div class="container">
+        <div class="section__header reveal">
+          <h2 class="section__heading" data-i18n="videos.heading">मेरे YouTube Videos</h2>
+          <p class="section__subheading" data-i18n="videos.subheading">मैं हिंदी में बच्चों के learning videos और अलग-अलग उपयोगी content बनाने की कोशिश करता हूं।</p>
+        </div>
+
+        <!-- Video Filters (V3.0 Addition) -->
+        <div class="video-filters reveal" id="videoFilters" style="display:flex; flex-wrap:wrap; gap:var(--sp-2); margin-bottom:var(--sp-5); justify-content:center; align-items:center;">
+          <button class="btn btn--sm btn--primary video-filter-btn active" data-video-cat="all" data-i18n="categories.all">सभी</button>
+          <button class="btn btn--sm btn--outline video-filter-btn" data-video-cat="kids" data-i18n="categories.kids">Kids Content</button>
+          <button class="btn btn--sm btn--outline video-filter-btn" data-video-cat="learning" data-i18n="categories.learning">Learning Guides</button>
+        </div>
+
+        <!-- Video Grid — filled by JS -->
+        <div class="videos__grid" id="videosGrid"></div>
+
+        <div class="section__cta reveal">
+          <a href="#" id="channelBtn" class="btn btn--youtube btn--lg" target="_blank" rel="noopener noreferrer" data-i18n="videos.channelBtn">
+            YouTube Channel पर जाएं →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         PROJECTS SECTION
+    ═══════════════════════════════════════════════════════════ -->
+    <section class="section projects" id="projects">
+      <div class="container">
+        <div class="section__header reveal">
+          <h2 class="section__heading" data-i18n="projects.heading">मेरे छोटे Projects</h2>
+          <p class="section__subheading" data-i18n="projects.subheading">ये कुछ छोटे apps, websites और AI experiments हैं, जिन पर मैंने काम किया है या अभी सीखते हुए काम कर रहा हूं।</p>
+        </div>
+
+        <!-- Projects Grid — filled by JS -->
+        <div class="projects__grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         AI PROMPT LIBRARY SECTION (V2.0)
+    ═══════════════════════════════════════════════════════════ -->
+    <section class="section prompts" id="prompts">
+      <div class="container">
+        <div class="section__header reveal">
+          <h2 class="section__heading" data-i18n="prompts.heading">AI Prompt Library</h2>
+          <p class="section__subheading" data-i18n="prompts.subheading">अपने काम को आसान बनाने के लिए शानदार और उपयोगी AI Prompts का संग्रह।</p>
+        </div>
+
+        <!-- Filter Controls -->
+        <div class="prompts__controls reveal" style="display:flex; flex-wrap:wrap; gap:var(--sp-3); margin-bottom:var(--sp-5); align-items:center; justify-content:space-between;">
+          <div class="prompt-filters" id="promptFilters" style="display:flex; flex-wrap:wrap; gap:var(--sp-2);">
+            <button class="btn btn--sm btn--primary prompt-filter-btn active" data-prompt-cat="all" data-i18n="categories.all">सभी</button>
+            <button class="btn btn--sm btn--outline prompt-filter-btn" data-prompt-cat="YouTube" data-i18n="categories.youtube">YouTube</button>
+            <button class="btn btn--sm btn--outline prompt-filter-btn" data-prompt-cat="Kids" data-i18n="categories.kids">Kids</button>
+            <button class="btn btn--sm btn--outline prompt-filter-btn" data-prompt-cat="AI" data-i18n="categories.ai">AI</button>
+            <button class="btn btn--sm btn--outline prompt-filter-btn" data-prompt-cat="Website" data-i18n="categories.website">Website</button>
+            <button class="btn btn--sm btn--outline prompt-filter-btn" data-prompt-cat="General" data-i18n="categories.general">General</button>
+            <button class="btn btn--sm btn--outline prompt-filter-btn" id="promptFavFilterBtn" data-prompt-cat="fav" data-i18n="prompts.favoriteBtn">⭐ पसंदीदा</button>
+          </div>
+          <div class="prompt-search-wrap" style="width: 100%; max-width: 300px; position: relative;">
+            <input type="text" id="promptSearchInput" data-i18n-placeholder="prompts.searchPlaceholder" placeholder="Prompts खोजें..." style="width:100%; padding:var(--sp-2) var(--sp-4); background:var(--color-bg); border:1px solid var(--color-border); border-radius:var(--radius-md); color:var(--color-white); outline:none;">
+          </div>
+        </div>
+
+        <!-- Prompts Grid -->
+        <div class="prompts__grid" id="promptsGrid" style="display:grid; grid-template-columns:repeat(auto-fill, minmax(300px, 1fr)); gap:var(--sp-5);"></div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         DOWNLOADS SECTION (V2.0)
+    ═══════════════════════════════════════════════════════════ -->
+    <section class="section downloads" id="downloads">
+      <div class="container">
+        <div class="section__header reveal">
+          <h2 class="section__heading" data-i18n="downloads.heading">Downloads</h2>
+          <p class="section__subheading" data-i18n="downloads.subheading">उपयोगी PDFs, Notes, ZIP फ़ाइलें और Apps यहाँ मुफ्त में उपलब्ध हैं।</p>
+        </div>
+
+        <!-- Downloads Grid -->
+        <div class="downloads__grid" id="downloadsGrid" style="display:grid; grid-template-columns:repeat(auto-fill, minmax(280px, 1fr)); gap:var(--sp-5);"></div>
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════════════════════════
+         LEARNING JOURNEY (TIMELINE)
+    ═══════════════════════════════════════════════════════════ -->
+    <section class="section journey" id="journey">
+      <div class="container">
+        <div class="section__header reveal">
+          <h2 class="section__heading" data-i18n="journey.heading">मेरी सीखने की Journey</h2>
+          <p class="section__subheading" data-i18n="journey.subheading">यह मेरी असली learning story है — कोई बड़ा अनुभव नहीं, बस एक छोटी शुरुआत।</p>
+        </div>
+
+        <div class="timeline">
+
+          <div class="timeline__item reveal" data-step="1">
+            <div class="timeline__marker">
+              <span class="timeline__icon" aria-hidden="true">📹</span>
+            </div>
+            <div class="timeline__content">
+              <h3 class="timeline__title" data-i18n="journey.step1Title">YouTube से शुरुआत</h3>
+              <p class="timeline__desc"  data-i18n="journey.step1Desc">वीडियो content और बच्चों के learning topics पर काम शुरू किया।</p>
+            </div>
+          </div>
+
+          <div class="timeline__item reveal" data-step="2">
+            <div class="timeline__marker">
+              <span class="timeline__icon" aria-hidden="true">🤖</span>
+            </div>
+            <div class="timeline__content">
+              <h3 class="timeline__title" data-i18n="journey.step2Title">AI Tools सीखना</h3>
+              <p class="timeline__desc"  data-i18n="journey.step2Desc">AI से prompts, scripts, thumbnails और video ideas बनाना सीखा।</p>
+            </div>
+          </div>
+
+          <div class="timeline__item reveal" data-step="3">
+            <div class="timeline__marker">
+              <span class="timeline__icon" aria-hidden="true">🌐</span>
+            </div>
+            <div class="timeline__content">
+              <h3 class="timeline__title" data-i18n="journey.step3Title">Website बनाना</h3>
+              <p class="timeline__desc"  data-i18n="journey.step3Desc">HTML, CSS, JavaScript और AI tools की मदद से छोटी websites बनाना शुरू किया।</p>
+            </div>
+          </div>
+
+          <div class="timeline__item reveal" data-step="4">
+            <div class="timeline__marker">
+              <span class="timeline__icon" aria-hidden="true">📱</span>
+            </div>
+            <div class="timeline__content">
+              <h3 class="timeline__title" data-i18n="journey.step4Title">Flutter App पर काम</h3>
+              <p class="timeline__desc"  data-i18n="journey.step4Desc">Trading calculator और दूसरे छोटे app ideas पर प्रयोग शुरू किया।</p>
+            </div>
+          </div>
+
+          <div class="timeline__item timeline__item--current reveal" data-step="5">
+            <div class="timeline__marker">
+              <span class="timeline__icon" aria-hidden="true">🌟</span>
+            </div>
+            <div class="timeline__content">
+              <h3 class="timeline__title" data-i18n="journey.step5Title">अभी भी सीख रहा हूं</h3>
+              <p class="timeline__desc"  data-i18n="journey.step5Desc">नई technology सीखकर धीरे-धीरे अपने projects बेहतर बना रहा हूं।</p>
+              <span class="timeline__badge" data-i18n="journey.currentBadge">अभी यहाँ हूं</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         SKILLS SECTION
+    ═══════════════════════════════════════════════════════════ -->
+    <section class="section skills" id="skills">
+      <div class="container">
+        <div class="section__header reveal">
+          <h2 class="section__heading" data-i18n="skills.heading">अभी मैं क्या-क्या सीख रहा हूं</h2>
+          <p class="section__subheading" data-i18n="skills.subheading">कोई percentage नहीं — बस सच्चाई।</p>
+        </div>
+
+        <div class="skills__grid">
+          <div class="skill-tag reveal"><span class="skill-tag__name" data-i18n="skills.skill1">YouTube Content Creation</span><span class="skill-tag__level level--practice" data-i18n="skills.skill1Level">Practice कर रहा हूं</span></div>
+          <div class="skill-tag reveal"><span class="skill-tag__name" data-i18n="skills.skill2">AI Prompt Writing</span><span class="skill-tag__level level--ai" data-i18n="skills.skill2Level">AI की मदद से काम करता हूं</span></div>
+          <div class="skill-tag reveal"><span class="skill-tag__name" data-i18n="skills.skill3">Basic Video Planning</span><span class="skill-tag__level level--learning" data-i18n="skills.skill3Level">सीख रहा हूं</span></div>
+          <div class="skill-tag reveal"><span class="skill-tag__name" data-i18n="skills.skill4">HTML &amp; CSS</span><span class="skill-tag__level level--basic" data-i18n="skills.skill4Level">Basic Knowledge</span></div>
+          <div class="skill-tag reveal"><span class="skill-tag__name" data-i18n="skills.skill5">Basic JavaScript</span><span class="skill-tag__level level--learning" data-i18n="skills.skill5Level">सीख रहा हूं</span></div>
+          <div class="skill-tag reveal"><span class="skill-tag__name" data-i18n="skills.skill6">Flutter &amp; Dart</span><span class="skill-tag__level level--learning" data-i18n="skills.skill6Level">सीख रहा हूं</span></div>
+          <div class="skill-tag reveal"><span class="skill-tag__name" data-i18n="skills.skill7">AI-Assisted Development</span><span class="skill-tag__level level--ai" data-i18n="skills.skill7Level">AI की मदद से काम करता हूं</span></div>
+          <div class="skill-tag reveal"><span class="skill-tag__name" data-i18n="skills.skill8">Thumbnail Design</span><span class="skill-tag__level level--practice" data-i18n="skills.skill8Level">Practice कर रहा हूं</span></div>
+          <div class="skill-tag reveal"><span class="skill-tag__name" data-i18n="skills.skill9">Kids Learning Content</span><span class="skill-tag__level level--practice" data-i18n="skills.skill9Level">Practice कर रहा हूं</span></div>
+          <div class="skill-tag reveal"><span class="skill-tag__name" data-i18n="skills.skill10">Basic Video Editing</span><span class="skill-tag__level level--learning" data-i18n="skills.skill10Level">सीख रहा हूं</span></div>
+        </div>
+
+        <!-- Legend -->
+        <div class="skills__legend reveal">
+          <span class="legend-item"><span class="legend-dot level--learning"></span><span data-i18n="skills.levelLearning">सीख रहा हूं</span></span>
+          <span class="legend-item"><span class="legend-dot level--basic"></span><span data-i18n="skills.levelBasic">Basic Knowledge</span></span>
+          <span class="legend-item"><span class="legend-dot level--practice"></span><span data-i18n="skills.levelPractice">Practice कर रहा हूं</span></span>
+          <span class="legend-item"><span class="legend-dot level--ai"></span><span data-i18n="skills.levelAI">AI की मदद से काम करता हूं</span></span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         FUTURE PLANS
+    ═══════════════════════════════════════════════════════════ -->
+    <section class="section future" id="future">
+      <div class="container">
+        <div class="section__header reveal">
+          <h2 class="section__heading" data-i18n="future.heading">आगे क्या करना चाहता हूं</h2>
+          <p class="section__subheading" data-i18n="future.subheading">ये मेरे छोटे-छोटे सपने और इरादे हैं।</p>
+        </div>
+
+        <div class="future__grid">
+          <div class="future-card reveal"><span class="future-card__check" aria-hidden="true">🎯</span><p data-i18n="future.plan1">अपने YouTube videos की quality बेहतर करना</p></div>
+          <div class="future-card reveal"><span class="future-card__check" aria-hidden="true">👶</span><p data-i18n="future.plan2">बच्चों के लिए और learning videos बनाना</p></div>
+          <div class="future-card reveal"><span class="future-card__check" aria-hidden="true">📱</span><p data-i18n="future.plan3">Flutter app को पूरा करना</p></div>
+          <div class="future-card reveal"><span class="future-card__check" aria-hidden="true">🌐</span><p data-i18n="future.plan4">आसान और उपयोगी websites बनाना</p></div>
+          <div class="future-card reveal"><span class="future-card__check" aria-hidden="true">🤖</span><p data-i18n="future.plan5">हिंदी में AI की जानकारी साझा करना</p></div>
+          <div class="future-card reveal"><span class="future-card__check" aria-hidden="true">🛠️</span><p data-i18n="future.plan6">छोटे creators और local businesses के लिए useful tools बनाना</p></div>
+          <div class="future-card reveal"><span class="future-card__check" aria-hidden="true">💻</span><p data-i18n="future.plan7">अपनी coding और design skills बेहतर करना</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════════════════════
+         BLOG SECTION
+    ════════════════════════════════════════════════════════════ -->
+    <section class="section blog" id="blog">
+      <div class="container">
+        <div class="section__header reveal">
+          <h2 class="section__heading" data-i18n="blog.heading">मेरा Blog</h2>
+          <p class="section__subheading" data-i18n="blog.subheading">मेरी learning journey, AI experiments और साधारण बातें — सरल भाषा में।</p>
+        </div>
+
+        <!-- Blog Filters (V2.0 Addition) -->
+        <div class="blog-filters reveal" id="blogFilters" style="display:flex; flex-wrap:wrap; gap:var(--sp-2); margin-bottom:var(--sp-5); justify-content:center;">
+          <button class="btn btn--sm btn--primary blog-filter-btn active" data-blog-cat="all" data-i18n="categories.all">सभी</button>
+          <button class="btn btn--sm btn--outline blog-filter-btn" data-blog-cat="AI" data-i18n="categories.ai">AI</button>
+          <button class="btn btn--sm btn--outline blog-filter-btn" data-blog-cat="YouTube" data-i18n="categories.youtube">YouTube</button>
+          <button class="btn btn--sm btn--outline blog-filter-btn" data-blog-cat="Kids" data-i18n="categories.kids">Kids</button>
+          <button class="btn btn--sm btn--outline blog-filter-btn" data-blog-cat="Website" data-i18n="categories.website">Website</button>
+          <button class="btn btn--sm btn--outline blog-filter-btn" data-blog-cat="General" data-i18n="categories.general">General</button>
+        </div>
+
+        <!-- Ad Unit in Blog -->
+        <div class="ad-unit reveal" id="adUnitBlog" aria-label="Advertisement"></div>
+
+        <!-- Blog Grid — filled by JS -->
+        <div class="blog__grid" id="blogGrid"></div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         CONTACT SECTION
+    ═══════════════════════════════════════════════════════════ -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="section__header reveal">
+          <h2 class="section__heading" data-i18n="contact.heading">मुझसे संपर्क करें</h2>
+          <p class="section__subheading" data-i18n="contact.subheading">YouTube, AI, छोटे app, website या किसी सामान्य digital idea के बारे में बात करनी हो तो message कर सकते हैं।</p>
+        </div>
+
+        <div class="contact__grid">
+
+          <!-- Contact Cards -->
+          <div class="contact__cards reveal">
+
+            <!-- WhatsApp Card -->
+            <div class="contact-card contact-card--whatsapp">
+              <div class="contact-card__icon" aria-hidden="true">💬</div>
+              <div class="contact-card__info">
+                <h3 class="contact-card__title" data-i18n="contact.whatsappCard">WhatsApp पर बात करें</h3>
+                <p class="contact-card__desc" data-i18n="contact.whatsappDesc">सीधे message करें — जल्दी reply मिलेगा।</p>
+                <a href="#" id="whatsappCardBtn" class="btn btn--whatsapp btn--sm" data-i18n="contact.whatsappBtn">WhatsApp खोलें</a>
+              </div>
+            </div>
+
+            <!-- Email Card -->
+            <div class="contact-card contact-card--email">
+              <div class="contact-card__icon" aria-hidden="true">📧</div>
+              <div class="contact-card__info">
+                <h3 class="contact-card__title" data-i18n="contact.emailCard">Email करें</h3>
+                <p class="contact-card__desc" id="contactEmailDisplay">lstech@example.com</p>
+                <a href="#" id="emailCardBtn" class="btn btn--outline btn--sm">Email →</a>
+              </div>
+            </div>
+
+            <!-- YouTube Card -->
+            <div class="contact-card contact-card--youtube">
+              <div class="contact-card__icon" aria-hidden="true">▶</div>
+              <div class="contact-card__info">
+                <h3 class="contact-card__title" data-i18n="contact.youtubeCard">YouTube Channel</h3>
+                <p class="contact-card__desc" data-i18n="contact.youtubeDesc">Videos देखें और subscribe करें।</p>
+                <a href="#" id="youtubeCardBtn" class="btn btn--youtube btn--sm" target="_blank" rel="noopener noreferrer" data-i18n="nav.youtubeBtn">YouTube Channel</a>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Contact Form -->
+          <div class="contact__form-wrap reveal reveal--right">
+            <h3 class="form__heading" data-i18n="contact.formHeading">Message भेजें</h3>
+
+            <form id="contactForm" class="contact-form" novalidate>
+              <!-- Web3Forms hidden key -->
+              <input type="hidden" name="access_key" id="web3formsKey" value="" />
+              <input type="hidden" name="subject" value="LS Tech Website — New Message" />
+              <input type="checkbox" name="botcheck" style="display:none" />
+
+              <div class="form-group">
+                <label for="fname" data-i18n="contact.nameLabel">आपका नाम</label>
+                <input type="text" id="fname" name="name" autocomplete="name"
+                       data-i18n-placeholder="contact.namePlaceholder"
+                       placeholder="जैसे: Rahul Kumar" required />
+                <span class="form-error" id="fnameError" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="fphone" data-i18n="contact.phoneLabel">Mobile Number</label>
+                <input type="tel" id="fphone" name="phone" autocomplete="tel"
+                       data-i18n-placeholder="contact.phonePlaceholder"
+                       placeholder="जैसे: 9876543210" required />
+                <span class="form-error" id="fphoneError" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="femail" data-i18n="contact.emailLabel">Email (optional)</label>
+                <input type="email" id="femail" name="email" autocomplete="email"
+                       data-i18n-placeholder="contact.emailPlaceholder"
+                       placeholder="जैसे: rahul@gmail.com" />
+                <span class="form-error" id="femailError" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="ftopic" data-i18n="contact.topicLabel">किस बारे में बात करनी है?</label>
+                <select id="ftopic" name="topic" required>
+                  <option value="" data-i18n="contact.topicDefault">— विषय चुनें —</option>
+                  <option value="YouTube"        data-i18n="contact.topic1">YouTube</option>
+                  <option value="Kids Learning"  data-i18n="contact.topic2">Kids Learning Video</option>
+                  <option value="AI Prompt"      data-i18n="contact.topic3">AI Prompt</option>
+                  <option value="Basic Website"  data-i18n="contact.topic4">Basic Website</option>
+                  <option value="Basic App"      data-i18n="contact.topic5">Basic App Idea</option>
+                  <option value="General"        data-i18n="contact.topic6">General Question</option>
+                </select>
+                <span class="form-error" id="ftopicError" role="alert"></span>
+              </div>
+
+              <!-- Subject Input (V2.0 Addition) -->
+              <div class="form-group">
+                <label for="fsubject" data-i18n="contact.subjectLabel">विषय (Subject)</label>
+                <input type="text" id="fsubject" name="custom_subject"
+                       data-i18n-placeholder="contact.subjectPlaceholder"
+                       placeholder="जैसे: Collaboration या Question" required />
+                <span class="form-error" id="fsubjectError" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="fmessage" data-i18n="contact.messageLabel">आपका Message</label>
+                <textarea id="fmessage" name="message" rows="4"
+                          data-i18n-placeholder="contact.messagePlaceholder"
+                          placeholder="जो भी बात करनी हो, यहाँ लिखें..." required></textarea>
+                <span class="form-error" id="fmessageError" role="alert"></span>
+              </div>
+
+              <!-- Math Captcha / Spam Protection (V3.0) -->
+              <div class="form-group">
+                <label for="fcaptcha" style="display:flex; justify-content:space-between;">
+                  <span data-i18n="contact.captchaLabel">स्पैम सुरक्षा (Spam Protection)</span>
+                  <span id="captchaQuestion" style="color:var(--color-blue-light); font-weight:700;"></span>
+                </label>
+                <input type="number" id="fcaptcha" name="captcha" required placeholder="उत्तर लिखें..." />
+                <span class="form-error" id="fcaptchaError" role="alert"></span>
+              </div>
+
+              <!-- File Attachment (V2.0 Addition) -->
+              <div class="form-group">
+                <label for="fattachment" data-i18n="contact.attachmentLabel">फ़ाइल अटैच करें (Attachment - Optional)</label>
+                <input type="file" id="fattachment" name="attachment" accept="image/*,application/pdf,.zip" style="padding:var(--sp-2) 0; background:none; border:none;" />
+                <span class="form-error" id="fattachmentError" role="alert"></span>
+              </div>
+
+              <button type="submit" class="btn btn--primary btn--full" id="submitBtn" data-i18n="contact.submitBtn">
+                Message भेजें
+              </button>
+
+              <p class="form__note" data-i18n="contact.note">
+                मैं एक individual creator हूं, इसलिए reply मिलने में थोड़ा समय लग सकता है।
+              </p>
+
+              <div id="formSuccess" class="form-success" aria-live="polite" hidden>
+                <span>✅</span> <span data-i18n="contact.successMsg">आपका message मिल गया! मैं जल्द ही reply करूंगा। 🙏</span>
+              </div>
+              <div id="formError" class="form-error-msg" aria-live="polite" hidden>
+                <span>❌</span> <span data-i18n="contact.errorMsg">कुछ गड़बड़ हुई। WhatsApp पर direct message करें।</span>
+              </div>
+
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         DASHBOARD SECTION (V2.0)
+    ═══════════════════════════════════════════════════════════ -->
+    <section class="section dashboard" id="dashboard">
+      <div class="container">
+        <div class="section__header reveal">
+          <h2 class="section__heading" data-i18n="dashboard.heading">Website Dashboard</h2>
+          <p class="section__subheading" data-i18n="dashboard.subheading">LS Tech website के वर्तमान आंकड़े और स्थिति।</p>
+        </div>
+
+        <div class="dashboard__grid reveal" style="display:grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap:var(--sp-4); margin-bottom:var(--sp-8);">
+          <!-- Blogs Stat -->
+          <div style="background:var(--color-card); border:1px solid var(--color-border); border-radius:var(--radius-lg); padding:var(--sp-5); text-align:center;">
+            <div style="font-size:32px; margin-bottom:var(--sp-2);">📝</div>
+            <span style="font-size:var(--text-xs); color:var(--color-gray-dim); text-transform:uppercase;" data-i18n="dashboard.totalBlogs">Total Blog Posts</span>
+            <h3 id="statBlogs" style="font-size:var(--text-3xl); color:var(--color-white); margin-top:var(--sp-1); font-weight:700;">0</h3>
+          </div>
+          <!-- Projects Stat -->
+          <div style="background:var(--color-card); border:1px solid var(--color-border); border-radius:var(--radius-lg); padding:var(--sp-5); text-align:center;">
+            <div style="font-size:32px; margin-bottom:var(--sp-2);">🛠️</div>
+            <span style="font-size:var(--text-xs); color:var(--color-gray-dim); text-transform:uppercase;" data-i18n="dashboard.totalProjects">Total Projects</span>
+            <h3 id="statProjects" style="font-size:var(--text-3xl); color:var(--color-white); margin-top:var(--sp-1); font-weight:700;">0</h3>
+          </div>
+          <!-- Videos Stat -->
+          <div style="background:var(--color-card); border:1px solid var(--color-border); border-radius:var(--radius-lg); padding:var(--sp-5); text-align:center;">
+            <div style="font-size:32px; margin-bottom:var(--sp-2);">▶</div>
+            <span style="font-size:var(--text-xs); color:var(--color-gray-dim); text-transform:uppercase;" data-i18n="dashboard.totalVideos">Total Videos</span>
+            <h3 id="statVideos" style="font-size:var(--text-3xl); color:var(--color-white); margin-top:var(--sp-1); font-weight:700;">0</h3>
+          </div>
+          <!-- Version / Last Updated Info -->
+          <div style="background:var(--color-card); border:1px solid var(--color-border); border-radius:var(--radius-lg); padding:var(--sp-5); text-align:center; display:flex; flex-direction:column; justify-content:center; gap:var(--sp-2);">
+            <div>
+              <span style="font-size:10px; color:var(--color-gray-dim); text-transform:uppercase;" data-i18n="dashboard.version">Website Version</span>
+              <div id="dashboardVersion" style="color:var(--color-blue-light); font-weight:700;">2.0.0</div>
+            </div>
+            <div style="border-top:1px solid var(--color-border); padding-top:var(--sp-2);">
+              <span style="font-size:10px; color:var(--color-gray-dim); text-transform:uppercase;" data-i18n="dashboard.lastUpdated">Last Updated</span>
+              <div id="dashboardUpdated" style="color:var(--color-white); font-weight:600; font-size:12px;">2026-07-19</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dashboard Sub-grid for QR & Optional Visitor Counter -->
+        <div class="dashboard__sub reveal" style="display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap:var(--sp-5); align-items:center;">
+          <!-- QR Codes Card -->
+          <div style="background:var(--color-card); border:1px solid var(--color-border); border-radius:var(--radius-lg); padding:var(--sp-5); display:flex; gap:var(--sp-4); align-items:center; justify-content:space-around;">
+            <div style="text-align:center;">
+              <h5 style="color:var(--color-white); font-size:12px; margin-bottom:var(--sp-2);">Website QR</h5>
+              <img id="qrWebsite" src="https://api.qrserver.com/v1/create-qr-code/?size=100x100&data=https://lstech.vercel.app" alt="Website QR" style="border:4px solid #fff; border-radius:4px; width:90px; height:90px;" />
+            </div>
+            <div style="text-align:center;">
+              <h5 style="color:var(--color-white); font-size:12px; margin-bottom:var(--sp-2);">YouTube QR</h5>
+              <img id="qrYoutube" src="https://api.qrserver.com/v1/create-qr-code/?size=100x100&data=https://www.youtube.com/@nursarykids2002" alt="YouTube QR" style="border:4px solid #fff; border-radius:4px; width:90px; height:90px;" />
+            </div>
+          </div>
+
+          <!-- Visitor Counter -->
+          <div style="background:var(--color-card); border:1px solid var(--color-border); border-radius:var(--radius-lg); padding:var(--sp-5); text-align:center;">
+            <p style="font-size:var(--text-sm); color:var(--color-gray); margin-bottom:var(--sp-3);">
+              Website Visitor Counter
+            </p>
+            <div style="display:inline-block; padding:var(--sp-2) var(--sp-4); background:rgba(37,99,235,0.1); border:1px solid rgba(37,99,235,0.2); border-radius:var(--radius-md); font-size:var(--text-xs); color:var(--color-blue-light); font-weight:600;">
+              ✨ Visitor Counter Active ✨
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       FOOTER (Restored V2.0)
+  ═══════════════════════════════════════════════════════════ -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer__grid">
+
+        <!-- Brand -->
+        <div class="footer__brand">
+          <a href="#home" class="nav__logo" aria-label="LS Tech">
+            <span class="logo__ls">LS</span><span class="logo__tech">Tech</span>
+            <span class="logo__icon" aria-hidden="true">✦</span>
+          </a>
+          <p class="footer__tagline" data-i18n="footer.tagline">एक साधारण हिंदी creator की learning और digital journey।</p>
+
+          <!-- Social Icons -->
+          <div class="footer__social">
+            <a href="#" id="footerYoutube"   class="social-icon social-icon--yt"  aria-label="YouTube"   target="_blank" rel="noopener noreferrer">▶</a>
+            <a href="#" id="footerWhatsapp"  class="social-icon social-icon--wa"  aria-label="WhatsApp">💬</a>
+            <a href="#" id="footerInstagram" class="social-icon social-icon--ig"  aria-label="Instagram" target="_blank" rel="noopener noreferrer">📸</a>
+            <a href="#" id="footerFacebook"  class="social-icon social-icon--fb"  aria-label="Facebook"  target="_blank" rel="noopener noreferrer">👤</a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer__links">
+          <h4 data-i18n="footer.quickLinks">Quick Links</h4>
+          <ul>
+            <li><a href="#home"     data-i18n="footer.home">होम</a></li>
+            <li><a href="#about"    data-i18n="footer.about">मेरे बारे में</a></li>
+            <li><a href="#videos"   data-i18n="footer.videos">Videos</a></li>
+            <li><a href="#projects" data-i18n="footer.projects">Projects</a></li>
+            <li><a href="#contact"  data-i18n="footer.contact">संपर्क करें</a></li>
+          </ul>
+        </div>
+
+        <!-- Follow -->
+        <div class="footer__follow">
+          <h4 data-i18n="footer.follow">Follow करें</h4>
+          <ul>
+            <li><a href="#" id="footerYoutube2"   target="_blank" rel="noopener noreferrer">▶ YouTube</a></li>
+            <li><a href="#" id="footerWhatsapp2">💬 WhatsApp</a></li>
+            <li><a href="#" id="footerInstagram2" target="_blank" rel="noopener noreferrer">📸 Instagram</a></li>
+            <li><a href="#" id="footerFacebook2"  target="_blank" rel="noopener noreferrer">👤 Facebook</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer__bottom">
+        <p data-i18n="footer.copyright">© 2026 LS Tech. All Rights Reserved.</p>
+        <p style="font-size: 11px; color: var(--color-gray-dim); margin-top: 4px;">
+          Version 3.0 Stable | Last Updated: 2026-07-20 | Developer: LS Tech
+        </p>
+        <p data-i18n="footer.madeWith">AI की मदद से प्यार और मेहनत के साथ बनाया गया।</p>
+        <div style="margin-top:var(--sp-2); display:flex; gap:var(--sp-3); justify-content:center; flex-wrap:wrap; font-size:12px;">
+          <a href="privacy.html" style="color:var(--color-gray-dim); text-decoration:none;">Privacy Policy</a> |
+          <a href="terms.html" style="color:var(--color-gray-dim); text-decoration:none;">Terms & Conditions</a> |
+          <a href="disclaimer.html" style="color:var(--color-gray-dim); text-decoration:none;">Disclaimer</a>
+        </div>
+        <!-- Hidden Admin Button -->
+        <button class="admin-trigger" id="adminTrigger" title="Admin Panel" aria-label="Admin">🔐</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       VIDEO MODAL POPUP
+  ════════════════════════════════════════════════════════════ -->
+  <div class="modal-overlay" id="videoModal" role="dialog" aria-modal="true" aria-labelledby="videoModalTitle" hidden>
+    <div class="modal-box modal-box--video">
+      <div class="modal-header">
+        <h3 class="modal-title" id="videoModalTitle"></h3>
+        <button class="modal-close" id="videoModalClose" aria-label="Close">✕</button>
+      </div>
+      <div class="video-modal__player">
+        <iframe
+          id="videoModalIframe"
+          src=""
+          frameborder="0"
+          allow="autoplay; encrypted-media; picture-in-picture"
+          allowfullscreen
+          title="Video Player"
+        ></iframe>
+      </div>
+      <div class="video-modal__footer">
+        <a href="#" id="videoModalYTLink" class="btn btn--youtube btn--sm" target="_blank" rel="noopener noreferrer" data-i18n="videoModal.watchOnYT">YouTube पर देखें</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════════════════════════
+       BLOG POST READER MODAL
+  ════════════════════════════════════════════════════════════ -->
+  <div class="modal-overlay" id="blogModal" role="dialog" aria-modal="true" aria-labelledby="blogModalTitle" hidden>
+    <div class="modal-box modal-box--blog">
+      <div class="modal-header">
+        <button class="modal-close" id="blogModalClose" aria-label="Close">✕</button>
+      </div>
+      <div class="blog-modal__content">
+        <div class="blog-modal__meta">
+          <span class="blog-modal__category" id="blogModalCategory"></span>
+          <span class="blog-modal__date" id="blogModalDate"></span>
+        </div>
+        <h2 id="blogModalTitle" class="blog-modal__title"></h2>
+        <div id="blogModalBody" class="blog-modal__body"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════════════════════════
+       PROJECT DETAILS MODAL (V3.0)
+  ════════════════════════════════════════════════════════════ -->
+  <div class="modal-overlay" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="projectModalTitle" hidden>
+    <div class="modal-box modal-box--blog">
+      <div class="modal-header">
+        <h3 class="modal-title" id="projectModalTitle" style="color:var(--color-white); font-weight:700;"></h3>
+        <button class="modal-close" id="projectModalClose" aria-label="Close">✕</button>
+      </div>
+      <div class="blog-modal__content">
+        <div id="projectModalBody" class="blog-modal__body">
+          <!-- Filled dynamically -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════════════════════════
+       ADMIN PANEL OVERLAY
+  ════════════════════════════════════════════════════════════ -->
+  <div class="admin-overlay" id="adminOverlay" hidden>
+    <div class="admin-panel">
+      <div class="admin-panel__header">
+        <h3>📝 <span data-i18n="admin.heading">Blog Admin Panel</span></h3>
+        <button class="admin-close" id="adminClose" aria-label="Close">✕</button>
+      </div>
+
+      <!-- Write Post Form -->
+      <div class="admin-form-wrap">
+        <form id="adminForm" class="admin-form" novalidate>
+          <input type="hidden" id="adminEditId" value="" />
+
+          <div class="admin-form__row">
+            <div class="form-group">
+              <label for="adminTitle" data-i18n="admin.titleLabel">Blog का Title</label>
+              <input type="text" id="adminTitle" data-i18n-placeholder="admin.titlePlaceholder" placeholder="जैसे: AI से मैंने क्या सीखा?" />
+            </div>
+            <div class="form-group">
+              <label for="adminCategory" data-i18n="admin.categoryLabel">Category</label>
+              <select id="adminCategory">
+                <option value="General">सामान्य / General</option>
+                <option value="AI">AI</option>
+                <option value="YouTube">YouTube</option>
+                <option value="Kids">बच्चे / Kids</option>
+                <option value="Website">Website</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="adminContent" data-i18n="admin.contentLabel">Blog Content (हिंदी में लिखें)</label>
+            <textarea id="adminContent" rows="8" data-i18n-placeholder="admin.contentPlaceholder" placeholder="यहाँ अपना blog लिखें..."></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="adminContentEn" data-i18n="admin.contentEnLabel">Blog Content (English — optional)</label>
+            <textarea id="adminContentEn" rows="4" data-i18n-placeholder="admin.contentEnPlaceholder" placeholder="Write in English (optional)..."></textarea>
+          </div>
+
+          <div class="admin-form__actions">
+            <button type="submit" class="btn btn--primary" data-i18n="admin.publishBtn">Publish करें</button>
+            <button type="button" class="btn btn--outline btn--sm" id="adminClearBtn" data-i18n="admin.clearBtn">Form साफ करें</button>
+            <button type="button" class="btn btn--outline btn--sm" id="adminExportBtn" data-i18n="admin.exportBtn">Export JSON</button>
+          </div>
+          <div id="adminMsg" class="admin-msg" aria-live="polite" hidden></div>
+        </form>
+      </div>
+
+      <!-- Saved Posts List -->
+      <div class="admin-posts">
+        <h4 data-i18n="admin.savedPosts">स्थानीय प्रकाशित Posts:</h4>
+        <div id="adminPostsList"></div>
+      </div>
+
+      <!-- Export Output -->
+      <div id="adminExportBox" class="admin-export" hidden>
+        <h4>📋 Export JSON — <small data-i18n="admin.exportNote">data/blogs.js में paste करें</small></h4>
+        <textarea id="adminExportText" rows="10" readonly></textarea>
+        <button class="btn btn--outline btn--sm" onclick="navigator.clipboard.writeText(document.getElementById('adminExportText').value).then(()=>alert('Copied!'))">Copy करें</button>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ═══════════════════════════════════════════════════════════
+       FLOATING BUTTONS
+  ═══════════════════════════════════════════════════════════ -->
+
+  <!-- WhatsApp Floating Button -->
+  <a href="#" id="whatsappFloat" class="whatsapp-float" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+    <span class="whatsapp-float__tooltip" data-i18n="whatsapp.tooltip">WhatsApp पर बात करें</span>
+  </a>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to Top" data-i18n-title="misc.backToTop">
+    ↑
+  </button>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       SEARCH OVERLAY MODAL (V2.0)
+  ═══════════════════════════════════════════════════════════ -->
+  <div class="modal-overlay" id="searchOverlay" role="dialog" aria-modal="true" aria-labelledby="searchTitle" hidden>
+    <div class="modal-box" style="max-width: 600px; padding: var(--sp-6);">
+      <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:var(--sp-4);">
+        <h3 id="searchTitle" style="color:var(--color-white); font-weight:700;" data-i18n="search.placeholder">खोजें (Search)</h3>
+        <button class="modal-close" id="searchClose" aria-label="Close">✕</button>
+      </div>
+      <div style="margin-bottom:var(--sp-4);">
+        <input type="text" id="searchInput" data-i18n-placeholder="search.placeholder" placeholder="खोजें..." style="width:100%; padding:var(--sp-3) var(--sp-4); background:var(--color-bg); border:1px solid var(--color-border); border-radius:var(--radius-md); color:var(--color-white); font-size:var(--text-lg); outline:none;" />
+      </div>
+      <div id="searchResults" style="display:flex; flex-direction:column; gap:var(--sp-3); max-height:400px; overflow-y:auto; scrollbar-width:thin;">
+        <!-- Filled dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       SETTINGS OVERLAY MODAL (V2.0)
+  ═══════════════════════════════════════════════════════════ -->
+  <div class="settings-overlay" id="settingsOverlay" role="dialog" aria-modal="true" hidden>
+    <div class="settings-panel">
+      <div class="settings-panel__header">
+        <h3>⚙️ <span data-i18n="settings.title">Website Settings</span></h3>
+        <button class="settings-panel__close" id="settingsClose" aria-label="Close">✕</button>
+      </div>
+      <div class="settings-panel__body">
+        <!-- Language Option -->
+        <div class="settings-group">
+          <label class="settings-group__label" data-i18n="settings.langLabel">Language</label>
+          <select id="settingLangSelect" class="settings-select">
+            <option value="hi">🇮🇳 हिन्दी</option>
+            <option value="en">🇺🇸 English</option>
+          </select>
+        </div>
+
+        <!-- Theme Option -->
+        <div class="settings-group">
+          <label class="settings-group__label" data-i18n="settings.themeLabel">Theme</label>
+          <div class="theme-options">
+            <button class="theme-btn" data-theme-opt="dark" data-i18n="settings.themeDark">🌑 Dark</button>
+            <button class="theme-btn" data-theme-opt="light" data-i18n="settings.themeLight">☀️ Light</button>
+          </div>
+        </div>
+
+        <!-- Font Size Option -->
+        <div class="settings-group">
+          <label class="settings-group__label" data-i18n="settings.fontLabel">Font Size</label>
+          <select id="settingFontSelect" class="settings-select">
+            <option value="small" data-i18n="settings.fontSmall">Small</option>
+            <option value="medium" data-i18n="settings.fontMedium">Medium</option>
+            <option value="large" data-i18n="settings.fontLarge">Large</option>
+          </select>
+        </div>
+
+        <!-- Animations Option -->
+        <div class="settings-group">
+          <label class="toggle-switch-label">
+            <span class="settings-group__label" data-i18n="settings.animLabel">Animations</span>
+            <div class="toggle-switch">
+              <input type="checkbox" id="settingAnimToggle" checked />
+              <span class="toggle-slider"></span>
+            </div>
+          </label>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       SCRIPTS (Order matters!)
+  ═══════════════════════════════════════════════════════════ -->
+  <script src="./data/projects.js"></script>
+  <script src="./data/videos.js"></script>
+  <script src="./data/config.js"></script>
+  <script src="./languages/hi.js"></script>
+  <script src="./languages/en.js"></script>
+  <script src="./data/blogs.js"></script>
+  <script src="./data/prompts.js"></script>
+  <script src="./data/downloads.js"></script>
+  <script src="./js/utils.js"></script>
+  <script src="./js/language.js"></script>
+  <script src="./js/theme.js"></script>
+  <script src="./js/settings.js"></script>
+  <script src="./js/search.js"></script>
+  <script src="./js/navigation.js"></script>
+  <script src="./js/dashboard.js"></script>
+  <script src="./js/videos.js"></script>
+  <script src="./js/projects.js"></script>
+  <script src="./js/downloads.js"></script>
+  <script src="./js/prompts.js"></script>
+  <script src="./js/blog.js"></script>
+  <script src="./js/pwa.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>

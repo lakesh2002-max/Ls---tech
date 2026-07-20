@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="hi" dir="ltr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Offline | LS Tech</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="stylesheet" href="./css/variables.css">
+  <link rel="stylesheet" href="./css/light.css">
+  <link rel="stylesheet" href="./css/dark.css">
+  <link rel="stylesheet" href="./css/style.css">
+  <style>
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      background-color: var(--color-bg);
+      font-family: 'Inter', 'Hind', sans-serif;
+      text-align: center;
+      padding: var(--sp-6);
+    }
+    .offline-container {
+      max-width: 500px;
+      background: var(--color-card);
+      border: 1px solid var(--color-border);
+      padding: var(--sp-10) var(--sp-8);
+      border-radius: var(--radius-xl);
+      box-shadow: var(--shadow-lg);
+    }
+    .offline-icon {
+      font-size: 70px;
+      margin-bottom: var(--sp-4);
+    }
+    .offline-title {
+      font-size: var(--text-2xl);
+      color: var(--color-white);
+      margin-bottom: var(--sp-3);
+    }
+    .offline-desc {
+      color: var(--color-gray);
+      font-size: var(--text-base);
+      margin-bottom: var(--sp-8);
+      line-height: 1.6;
+    }
+    .offline-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--sp-2);
+    }
+  </style>
+</head>
+<body>
+  <div class="offline-container">
+    <div class="offline-icon">📶🚫</div>
+    <h1 class="offline-title">इंटरनेट कनेक्शन नहीं है / Offline</h1>
+    <p class="offline-desc">
+      आप अभी इंटरनेट से कनेक्टेड नहीं हैं। कृपया अपना इंटरनेट कनेक्शन चेक करें और दोबारा कोशिश करें।<br>
+      You are not connected to the internet right now. Please check your connection and try again.
+    </p>
+    <button onclick="window.location.reload();" class="btn btn--primary offline-btn">
+      🔄 पुनः प्रयास करें / Retry Connection
+    </button>
+  </div>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="hi" dir="ltr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 — Page Not Found | LS Tech</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="stylesheet" href="./css/variables.css">
+  <link rel="stylesheet" href="./css/light.css">
+  <link rel="stylesheet" href="./css/dark.css">
+  <link rel="stylesheet" href="./css/style.css">
+  <style>
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      background-color: var(--color-bg);
+      font-family: 'Inter', 'Hind', sans-serif;
+      text-align: center;
+      padding: var(--sp-6);
+    }
+    .error-container {
+      max-width: 500px;
+      background: var(--color-card);
+      border: 1px solid var(--color-border);
+      padding: var(--sp-10) var(--sp-8);
+      border-radius: var(--radius-xl);
+      box-shadow: var(--shadow-lg);
+    }
+    .error-code {
+      font-size: clamp(60px, 10vw, 100px);
+      font-weight: 800;
+      color: var(--color-blue-light);
+      line-height: 1;
+      margin-bottom: var(--sp-4);
+      text-shadow: 0 0 20px rgba(56, 189, 248, 0.2);
+    }
+    .error-title {
+      font-size: var(--text-2xl);
+      color: var(--color-white);
+      margin-bottom: var(--sp-3);
+    }
+    .error-desc {
+      color: var(--color-gray);
+      font-size: var(--text-base);
+      margin-bottom: var(--sp-8);
+      line-height: 1.6;
+    }
+    .error-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--sp-2);
+    }
+  </style>
+</head>
+<body>
+  <div class="error-container">
+    <div class="error-code">404</div>
+    <h1 class="error-title">पेज नहीं मिला / Page Not Found</h1>
+    <p class="error-desc">
+      क्षमा करें, जिस पेज को आप ढूंढ रहे हैं वह मौजूद नहीं है या हटा दिया गया है।<br>
+      Sorry, the page you are looking for does not exist or has been moved.
+    </p>
+    <a href="./index.html" class="btn btn--primary error-btn">
+      🏠 मुख्य पृष्ठ पर जाएं / Go Home
+    </a>
+  </div>
+</body>
+</html>

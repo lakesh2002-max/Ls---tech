@@ -1,0 +1,36 @@
+/**
+ * LS Tech Website — Light Theme CSS Overrides
+ * ===========================================
+ */
+[data-theme="light"] {
+  --color-bg:             #f3f4f6;
+  --color-bg-alt:         #ffffff;
+  --color-card:           #f9fafb;
+  --color-card-hover:     #ffffff;
+  --color-border:         #e5e7eb;
+  --color-white:          #111827;
+  --color-gray:           #374151;
+  --color-gray-dim:       #9ca3af;
+  --color-gradient-start: #e0f2fe;
+  --color-gradient-end:   #dbeafe;
+  
+  --shadow-sm:   0 1px 2px rgba(0,0,0,0.05);
+  --shadow-md:   0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -1px rgba(0,0,0,0.06);
+  --shadow-lg:   0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -2px rgba(0,0,0,0.05);
+  --shadow-blue: 0 4px 20px rgba(59,130,246,0.1);
+}
+
+/* Specific elements for Light Mode styling */
+[data-theme="light"] .header {
+  background: rgba(255, 255, 255, 0.7);
+}
+[data-theme="light"] .header.scrolled {
+  background: rgba(255, 255, 255, 0.85);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+[data-theme="light"] .mobile-menu {
+  background: #ffffff;
+}
+[data-theme="light"] .settings-select {
+  background: #ffffff;
+}
